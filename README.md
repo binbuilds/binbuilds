@@ -7,7 +7,7 @@
 </p>
 
 
-## 💻 Tech Stack & Tools
+## Tech Stack & Tools
 
 ### Languages
 <p align="left">
