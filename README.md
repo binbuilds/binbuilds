@@ -1,4 +1,4 @@
-# Hi there, I'm Bianka! 👋
+# Hi there, I'm Bianka!<img src="https://media.tenor.com/XHZd187xd7YAAAAi/cat.gif" width="100" align="center"/>
 
 <p align="left">
   <img src="https://media.tenor.com/tQThay3xZ-oAAAAi/cat.gif" align="right" width="150" alt="Cute pixel cat"/>
