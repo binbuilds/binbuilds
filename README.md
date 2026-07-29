@@ -1,8 +1,7 @@
 # Hi there, I'm Bianka! 👋
 
-I'm a Computer Science student with a deep passion for **UI/UX Design**. I love creating intuitive, user-friendly experiences and bridging the gap between aesthetics and functionality. I am always excited to learn, grow, and take on new challenges, and I'm currently focused on expanding my skill set in both **Design** and **Cybersecurity**.
+I'm a Computer Science student with a deep passion for UI/UX Design. I love creating intuitive, user-friendly experiences and bridging the gap between aesthetics and functionality. I am always excited to learn, grow, and take on new challenges, and I'm currently focused on expanding my skill set in both Design and Cybersecurity.
 
----
 
 ## 💻 Tech Stack & Tools
 
@@ -25,7 +24,6 @@ I'm a Computer Science student with a deep passion for **UI/UX Design**. I love 
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
 </p>
 
----
 
 ## 🌐 Let's Connect!
 <p align="left">
