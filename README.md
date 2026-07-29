@@ -29,10 +29,10 @@ I'm a Computer Science student with a deep passion for **UI/UX Design**. I love 
 
 ## 🌐 Let's Connect!
 <p align="left">
-  <a href="URL_DE_TU_LINKEDIN" target="_blank">
+  <a href="www.linkedin.com/in/bianka-lino-246674364" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="mailto:TU_CORREO@gmail.com" target="_blank">
+  <a href="mailto:biankalino7@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
 </p>
