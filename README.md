@@ -1,7 +1,7 @@
 # Hi there, I'm Bianka!<img src="https://media.tenor.com/XHZd187xd7YAAAAi/cat.gif" width="100" align="center"/>
 
   
-  I'm a Computer Science student with a deep passion for UI/UX Design. I love creating intuitive, user-friendly experiences and bridging the gap between aesthetics and functionality. I am always excited to learn, grow, and take on new challenges, and I'm currently focused on expanding my skill set in both Design and Cybersecurity.
+  I'm a Computer Science student with a deep passion for UI/UX Design. I love creating intuitive, user-friendly experiences and bridging the gap between aesthetics and functionality. I am always excited to learn, grow, and take on new challenges, and I'm currently focused on expanding my skill set in both Design.
 </p>
 
 
